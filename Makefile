@@ -16,3 +16,8 @@ test:
 	mkdir -p build
 	xcrun clang $(FLAGS) Tests/Tests.m -o build/Tests
 	./build/Tests
+
+.PHONY: dmg
+dmg:
+	$(MAKE) build FLAGS="$(FLAGS) -arch arm64 -arch x86_64 -mmacosx-version-min=13.0"
+	bash package.sh
