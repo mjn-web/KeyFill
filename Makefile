@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-only
 APP := build/KeyFill.app
 FLAGS := -fobjc-arc -Wno-deprecated-declarations -framework Cocoa -framework Carbon -framework Security
 

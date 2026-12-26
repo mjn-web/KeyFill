@@ -61,6 +61,6 @@ launchctl bootstrap "gui/$(id -u)" "$HOME/Library/LaunchAgents/local.keyfill.Key
 
 `make test` 在模拟事件中检查长短按、暂停、目标变化、密码格式及诊断记录。它不会触发真实锁屏或发送密码。实机兼容性请使用「试填」验证。反馈时请注明系统版本、键盘型号、触发操作和脱敏后的诊断状态。不要上传密码、验证码、账户截图或其他隐私信息。
 
-## 许可状态
+## 许可证
 
-当前为本地整理版，尚未指定开源许可证，也未发布到 GitHub。
+KeyFill 采用 [GNU General Public License v3.0](LICENSE)（仅第 3 版，SPDX 标识为 `GPL-3.0-only`）。你可以在遵守许可证的前提下使用、修改和分发本项目。分发受许可约束的二进制版本时，须按许可证要求提供对应源码。本软件按现状提供，不提供任何担保。

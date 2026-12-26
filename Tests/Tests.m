@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: GPL-3.0-only
 #define KEYFILL_TEST 1
 #include "../Sources/main.m"
 #include <assert.h>

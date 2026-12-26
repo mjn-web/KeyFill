@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: GPL-3.0-only
 #import <Carbon/Carbon.h>
 #import <Cocoa/Cocoa.h>
 #import <Security/Security.h>
