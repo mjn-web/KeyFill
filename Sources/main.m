@@ -453,10 +453,9 @@ static OSStatus hit(EventHandlerCallRef a, EventRef b, void *c) {
     signal(SIGTERM, finish);
     configured = SecItemCopyMatching((__bridge CFDictionaryRef)query(), NULL) == 0;
     paused = [NSUserDefaults.standardUserDefaults boolForKey:@"paused"];
-    menuIcon = [[NSImage alloc] initWithContentsOfFile:[NSBundle.mainBundle pathForResource:@"KeyFill"
-                                                                                     ofType:@"icns"]];
-    menuIcon.size = NSMakeSize(21, 21);
-    menuIcon.template = NO;
+    menuIcon = [NSImage imageNamed:@"KeyFillMenuTemplate"];
+    menuIcon.size = NSMakeSize(22, 22);
+    menuIcon.template = YES;
     bar = [[NSStatusBar systemStatusBar] statusItemWithLength:NSVariableStatusItemLength];
     NSMenu *m = [NSMenu new];
     bar.menu = m;

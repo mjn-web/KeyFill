@@ -6,7 +6,7 @@ FLAGS := -fobjc-arc -Wno-deprecated-declarations -framework Cocoa -framework Car
 build:
 	mkdir -p $(APP)/Contents/MacOS $(APP)/Contents/Resources
 	cp Resources/Info.plist $(APP)/Contents/
-	cp Resources/KeyFill.icns $(APP)/Contents/Resources/
+	cp Resources/KeyFill.icns Resources/KeyFillMenuTemplate*.png $(APP)/Contents/Resources/
 	xcrun clang $(FLAGS) Sources/main.m -o $(APP)/Contents/MacOS/KeyFill
 	codesign --force --sign - --options runtime $(APP)
 	codesign --verify --strict $(APP)

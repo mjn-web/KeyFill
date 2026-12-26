@@ -2,14 +2,14 @@
 <h1 align="center">KeyFill</h1>
 <p align="center">用妙控键盘的锁屏键，在部分 macOS 授权窗口填入本机密码。</p>
 
-KeyFill 是一款实验性的 macOS 菜单栏工具，适用于没有 Touch ID 的特定型号妙控键盘。识别到支持的密码框后，菜单栏图标变为「填入」。短按并松开锁屏键发送六位数字，按住约 0.6 秒请求锁屏。程序不发送回车。
+KeyFill 是一款实验性的 macOS 菜单栏工具，适用于没有 Touch ID 的特定型号妙控键盘。平时显示跟随系统深浅模式的单色「·K」图标。识别到支持的密码框后，菜单栏图标变为「填入」。短按并松开锁屏键发送六位数字，按住约 0.6 秒请求锁屏。程序不发送回车。
 
 > [!WARNING]
 > **锁屏键无法验证操作者的身份。** 任何能操作已解锁 Mac 的人都可能借此批准管理员请求或打开密码库。映射生效时 F18 也能触发。只在理解风险、设备由自己独占时考虑使用。共享电脑、公共场所和受管理的工作设备不建议使用。若你使用更长的密码，请保留原密码，不要为使用本工具改成六位数字。
 
 ## 下载安装
 
-[下载 KeyFill 1.0.0 通用安装包（DMG）](https://github.com/mjn-web/KeyFill/releases/download/v1.0.0/KeyFill-1.0.0-universal.dmg) · [版本说明、对应源码和 SHA-256 校验值](https://github.com/mjn-web/KeyFill/releases/tag/v1.0.0)
+[下载 KeyFill 1.0.1 通用安装包（DMG）](https://github.com/mjn-web/KeyFill/releases/download/v1.0.1/KeyFill-1.0.1-universal.dmg) · [版本说明、对应源码和 SHA-256 校验值](https://github.com/mjn-web/KeyFill/releases/tag/v1.0.1)
 
 1. 打开 DMG，将 KeyFill 拖进 Applications（应用程序），推出磁盘映像，再从应用程序打开。若已有同名应用，先退出并备份旧版本。
 2. 安装包包含 Apple 芯片和 Intel 两种架构，最低部署目标为 macOS 13。仅在 Apple 芯片 Mac 上进行打包检查，低版本系统和 Intel 未经实机验证。
